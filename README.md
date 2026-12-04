@@ -1,10 +1,13 @@
 更新：
 
 在autodl上租了一张RTX 4090，训练速度提升了百倍以上。然后继续调参，某次的训练效果如下：
-![](result/Figure_7.png)![](result/Figure_8.png)
+
+<img src="result/Figure_7.png" alt="训练效果图 7" width="49%"> <img src="result/Figure_8.png" alt="训练效果图 8" width="49%">
+
 训练集上的表现已经脱离随机状态，而测试集仍然是处于随机乱猜的锯齿状，有点过拟合，继续调参（减小学习率、增加训练轮次、加大权重衰减、进一步减少模型参数规模）：
 
-![](result/Figure_9.png)![](result/Figure_10.png)
+<img src="result/Figure_9.png" alt="训练效果图 9" width="49%"> <img src="result/Figure_10.png" alt="训练效果图 10" width="49%">
+
 可以看到小数据集上的全参数训练已经开始渐渐脱离随机乱猜的状态。
 
 ![](result/Figure_11.png)
